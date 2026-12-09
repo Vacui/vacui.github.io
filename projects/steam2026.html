@@ -118,13 +118,16 @@
             <h2 id="intro" class="title-link uk-heading-divider"><a href="#intro">Steam genres, six years later</a></h2>
             <div style="margin-top: 30px;">
               <div>
+                <p>Six years after predicting Steam’s future, I checked: twice the games, the same prices, and a genre mix on the move.</p>
+                <hr>
                 <p>Before moving to the meat of the article, here is the mandatory disclaimer about AI usage (we live in strange times).</p>
                 <p>During the production of this article I used the AI model Claude to write the SQL queries (which I ran on my own database), suggest avenues to explore, fact-check my drafts against the data, propose edits and draft some passages, and prepare the chart data and the documentation of the dataset. I personally verified <span class="uk-text-italic">everything</span> it produced.</p>
                 <p class="uk-text-bold">Everything the analysis relies on, from the raw data to the queries, is freely available at the end of the article, so you can check it yourself.</p>
                 <hr>
-                <p>On 12 September 2026, Valve's digital store, Steam, celebrated 23 years of activity. It so happens that in 2020 I attempted to predict the following three years of the platform's bustling activity.</p>
-                <p>Today I will look back at what I stated then: were my predictions right? And what changed instead? Which genres are gaining ground, and did prices keep up with inflation?</p>
-                <br>
+                <p>On 12 September 2026, Valve’s digital store, Steam, celebrated 23 years of activity. It so happens that in 2020 I attempted to predict the following three years of the platform’s bustling life.</p>
+                <p>Today I will look back at what I stated then. Among other things, I said we would see a third to almost half more games by 2023, prices up by about a quarter, and the disappearance of MMO DLCs. All three come from what Steam’s store makes public: how many games come out, what they cost and how much extra content they get, not how many people play them or how much they earn.</p>
+                <p>Did I get it right? And what changed instead? I’ll first check my predictions against what happened up to 2023, then look at the years since, up to 2025, and try to make sense of them.</p>
+                <hr>
                 <p>I originally analysed over 40K (not the franchise) games, or 69K counting DLCs. Before doing anything, I used Steam's public store API to re-fetch every app, plus all the new ones released since, bringing the total to about 113K games, or 169K with DLCs. I excluded 2026 as it is still in progress. About 6% of the games in my 2020 data can no longer be bought.</p>
                 <p>Looking at the release distribution, nearly 2/3 of games came out between 2021 and 2025. While 2020 saw 9,242 new games hit the store, in 2025 they were 21,098, more than double. Surprisingly, the average price of a paid game barely moved, from €8.40 in 2020 to €8.44 in 2025, which makes it about 18% cheaper after inflation.</p>
                 <p>All prices I will present are in euros and refer to the list price, thus before any discount. Genre and yearly averages cover only paid games. Where noted, prices are adjusted for inflation using the euro area consumer price index from Eurostat, which rose 22.6% from 2020 to 2025. 2020 prices come from the data collected for the previous article; games from 2021 onward show this autumn's prices. I chose to treat every price as if it were the game's launch price, because half of the games released in 2020 have never changed price, and on average they cost only 3% less today than at launch.</p>
@@ -133,7 +136,7 @@
                 <h3 id="checking" class="uk-heading-bullet uk-width-1-1"><a href="#checking" class="uk-link-reset">Checking the 2020 article</a></h3>
                 <h4>Releases</h4>
                 <p>As in 2020, games come in a great variety of genres, some bigger than the others. Action, Adventure and Casual remain kings (skipping over Indie, which appears on most games): together they are still on more than 80% of releases.</p>
-                <p>Looking at each genre individually, it turns out my prediction of +30–45% underestimated (good!) the growth for many of them. Compared with 2020, Racing and RPG games grew by almost 60% by 2023, and Adventure, Simulation and Casual by more than 45%. Strategy (43%) and Action (38%) landed inside the range, while Indie (30%) and Sports (23%) fell just below it. MMO grew the least, 16%, close to the 13% I had predicted.</p>
+                <p>Looking at each genre individually, it turns out my prediction of +30–45% underestimated (good!) the growth for many of them. Compared with 2020, the number of Racing and RPG games released grew by almost 60% by 2023, and Adventure, Simulation and Casual by more than 45%. Strategy (43%) and Action (38%) landed inside the range, while Indie (30%) and Sports (23%) fell just below it. MMO grew the least, 16%, close to the 13% I had predicted.</p>
                 <blockquote class="uk-margin-medium uk-margin-medium-left">
                   <span class="uk-text-muted" uk-icon="icon: quote-right; ratio: 1.5"></span>
                   <p class="uk-margin-remove">The number of games released grew 42% from 2020 to 2023, with Racing and RPG pulling ahead by almost 60%.</p>
